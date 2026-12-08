@@ -1,0 +1,9 @@
+0 Hose
+1 T-shirt
+2 Pullover
+3 Mütze
+4 Schal
+5 Kleid
+6 Rock
+7 Handschuhe
+8 Schuhe
